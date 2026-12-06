@@ -1,0 +1,21 @@
+NEW EKTA COVER MANAGER — Android Studio ke bina APK banana
+
+Is project mein GitHub Actions workflow diya hai. Isse APK GitHub ke cloud computer par build hoga; aapko Android Studio install nahi karna padega.
+
+ZAROORI BAAT:
+- GitHub account chahiye (free account chalega).
+- Yeh workflow debug APK banata hai, personal testing/install ke liye.
+- APK build hona online backup ka matlab nahi hai. Is app ke current version mein data phone par local save hota hai aur manual JSON backup/restore hai. Automatic cloud backup abhi configure nahi hai.
+
+STEPS:
+1. https://github.com par free account banayein ya sign in karein.
+2. New repository banayein. Naam: new-ekta-cover-manager. Public ya Private dono chalenge.
+3. Repository mein Add file > Upload files par click karein.
+4. Is ZIP ko computer par Extract karein.
+5. NEW_EKTA_ANDROID folder ke ANDAR ki sab files/folders upload karein. .github folder bhi zaroor upload hona chahiye. Agar Windows mein .github nahi dikhe, File Explorer > View > Show > Hidden items on karein.
+6. Commit changes karein. Upload ke baad GitHub repository ke Actions tab mein workflow chalega.
+7. Agar workflow automatic start na ho: Actions > Build NEW EKTA COVER MANAGER APK > Run workflow > Run workflow.
+8. Build complete hone par run kholein. Neeche Artifacts mein NEW-EKTA-COVER-MANAGER-APK download karein.
+9. Downloaded artifact ZIP ko Extract karein. Usmein app-debug.apk milega. APK phone mein bhejkar install karein.
+
+Agar GitHub upload mein dikkat ho, screenshot bhejein; agla step bataya ja sakta hai.
